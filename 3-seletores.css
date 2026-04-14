@@ -1,0 +1,55 @@
+/* uso de seletores
+-Caso queira usar a mesma configuração de CSS 
+para toda a página usamos o *{}(asterisco)
+*/
+
+/* *{
+    color: red;
+    background: violet;
+} */
+
+ /*Também podemos usar outro tipo de seletor sendo eles:
+ - class: pode servir  para mais de um elemento, sendo usada da
+ seguinte forma:.nome_da_classe
+
+ - id: dá um nome(identidade) a tag para poder usar a 
+ não podendo colocar o mesmo "ID" para vários
+  elementos ou TAG, para usar,usa-se: #nome_da_id
+ */
+/*
+ #titulo{
+color:red;
+font-size: 55px;
+ }
+
+ #paragrafo{
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+ }
+ #botao1{
+    background: green;
+ }
+
+  #botao2{
+    background: blueviolet;
+ }
+    */
+
+    /*
+    .texto{
+        color: red;
+        font-weight:bold ;
+    }
+
+.botao{
+    background: blue;
+}
+*/
+
+/*Caso queira aplicar a mesma condição do CSS para todas as TAg's
+podemos colocar todas em apenas 1 linha.
+ Cada um deve ser separado por vírgula,ex. abaixo*/
+ .texto,.botao,p{
+    color: red;
+ }

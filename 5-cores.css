@@ -1,0 +1,23 @@
+h1 {
+    background: rgb(50, 10, 100);
+
+    /*nessa aula será apresentada as formas de utilizar as cores
+,onde podemos colocar diretamente o nome das cores, em inglês,
+ou usar alguns formatos de cores já predefinidas pelo
+código hexadecimal.
+-A primeira é o formato 
+RGB( RED,GREEN E BLUE), onde cada cor vai de 0 a 255,
+para usar esse formato é preciso colocar "rgb()" 
+- O outro formato é o hexadecimal(16),ex. abaixo,
+coloca o '*' e digita a cor que deseja*/
+
+}
+
+p {
+
+    background: #ff0000;
+}
+
+/* qualquer dúvida sobre cores, pode-se usar o site adobe color,
+onde terá várias possibilidades de cores e facilita as combinações
+e as cores que se deseja, ou*/

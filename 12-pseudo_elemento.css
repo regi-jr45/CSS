@@ -1,0 +1,44 @@
+/* PSEUDO ELEMENTO- é uma forma de esrtilizar meus elementos
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*
+input {
+    border: 1px solid red;
+    color: blue;
+}  */
+
+/*os dois pontos no input serve para mudar algumas 
+características do elemento, por isso pseudo_elemento*/
+/*
+input::placeholder {
+    color: #ff1396;
+} 
+
+p {
+    color: blue;
+} */
+/*significa mudar a primeira letra para as condições que
+implementar*/
+/*
+p::first-letter{
+    color: red;
+}  */
+/*-Também tem o first-line, que serve para colorir a primeira 
+linha
+-Também tem o after e before*/
+a{
+    color: blue;
+}
+
+a::before{
+    content: "->";
+}
+
+a::after{
+    content: "->";
+}

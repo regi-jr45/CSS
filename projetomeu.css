@@ -1,0 +1,100 @@
+/*Fonte usada no projeto> monserrat*/
+/*Toda vez que quiser colocar para todo o texto
+coloca '*'  */
+
+* {
+
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin: 44px 0 144px 76px;
+}
+
+.link-header {
+    color: #989D9C;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 29px;
+    cursor: pointer;
+    margin-right: 23px;
+
+}
+
+.button-header {
+    width: 130;
+    height: 41;
+    border-radius: 50px;
+    background: #665ae1;
+    border: none;
+    font-size: 24px;
+    line-height: 29px;
+    color: #ffffff;
+    cursor: pointer;
+
+}
+
+section {
+    display: inline-block;
+    margin-left: 86px;
+}
+
+.logo-image {
+    width: 568;
+    height: 500;
+    margin-left: 125px;
+    display: inline-block;
+
+}
+
+h1 {
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 100%;
+    color: #515151;
+    width: 513;
+    height: 122;
+    text-align: center;
+}
+
+h2 {
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 71px;
+    color: #515151;
+    text-align: center;
+
+}
+
+p {
+    font-weight: 400;
+    font-size: 24px;
+    color: #848484;
+    line-height: 29px;
+    width: 515px;
+    margin-top: 32px;
+    margin-bottom: 65px;
+    text-align: justify;
+    
+}
+
+.button-main {
+    width: 239px;
+    height: 64px;
+    border-radius: 30px;
+    background: #ADFF00;
+    border: none;
+    cursor: pointer;
+    filter: drop-shadow(opx 4px 4px rgba(0,-0, -0, -0,25));
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 34px;
+    color: #000000;
+    text-align: center;
+    margin-left: 120px;
+
+
+}

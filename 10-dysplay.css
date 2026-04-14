@@ -1,0 +1,54 @@
+.box{
+    
+    background:#ff1395 ;
+    height: 50px;
+    width: 50px;
+    margin: 10px;
+    display: inline-block;
+
+}
+
+.box-2{
+
+    background: #ffff00;
+}
+
+.box-3{
+
+    background: #0003ff;
+}
+
+
+
+/* DISPLAY
+-BLOCK
+-INLINE
+-INLINE-BLOCK
+
+
+-GRID
+-FLEX
+
+
+-BLOCK
+vEM COMO PADRÃO : DIV, SECTION, P, H1, H2, UL, LI, ARTICLE...
+
+
+-OCUPA 100% DA LARGURA DO ELEMENTO PAI
+-SEMPRE OCUP TODA A LINHA
+- ALTUR DEFINIDA DE ACORDO COM O CONTEÚDO
+-PODEMOS DEDINIR HEIGHT E WIDTH
+- PODEMOS DEFINIR VALORES DE MARGIN
+
+-INLINE
+vem como padrão a, span, b. i...
+
+-Elementos em linha
+-Não permite alterar width e height
+-N~spo podemos definir valores de margin top e botton
+- Ganha comportamento de uma palavra
+
+-INLINE-BLOCK
+-Elementos em linha, porém copm característoca do display Block
+- Altura e largura podem ser alteradas
+*/

@@ -1,0 +1,120 @@
+/* PSEUIDO CLASSES - trocar estilops em momentos específicos
+
+:active - quando o elemento está ativo, ou seja, está sendo pressionado.
+:visited - seleciona o link que foi visitado
+:host- quando o mouse passe em cima do elemento
+:checked - usado em radio / checkbox / select
+:disabled - elemento desabilitado / button / input
+:enabled - elemento está  habilitado
+:focus - é aplicada quando um elemento recebe foco, o que pode 
+ocorrer quando o usuario seleciona o elemento
+:read-only - seleciona input ou textareaque são apenas leitura
+:empty - elemento que não tem filho
+
+:first-child - primeiro filho / Ex.: primeira li de uma ul / primeiro span de uma div
+:first-of-type - primeiro elemento de seu tipo entre os filhos de seu elemento pai
+:last-child - último filho
+:last-of-type- primeiro elemento de seu tipo entre os filhos de seu elemento pai
+:not() - estiliza os elementos, exceto o que está dentro dos ()
+:nth-child() - selecione o elemento baseado na sua posição. Ex.:nth-child(3)
+:nth-last-child() - seleciona o elemento baseado na sua posição, contando de trás pra frente. 
+
+só lembrando para acessar a pseudo classe usa':' e para 
+ e para o pseudo elemento são'::"
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*esse estilo só vai ssr aplicado quando o elemento estiver ativo*/
+/*:active{
+    color: red;
+
+}*/
+
+/*Serve para toda que que acessar alguma vez o link ele ficar de outra cor para entender que ja foi acessado*/
+/*
+:visited{
+    color: red;
+}*/
+
+/*Para quando passar o mouse o link mudar de cor*/
+/*:hover{
+    color: red;
+}*/
+
+/*Vai ser acionado quando der o check no input*/
+/*input:checked{
+    width:100px;
+    height: 100px;
+}*/
+
+/*desabilita qualquer ação que deveria acongtecer depois de acionado*/
+/*input:disabled{
+
+}*/
+
+/*quando acionar vai focar os parametros pedidos*/
+/*input:focus{
+    border: 1px solid blue;
+    outline: none;
+}*/
+/*deixa a borda da cor que deixar aqui definido*/
+/*input:read-only{
+    border: 1px solid red;
+    outline: none;
+}*/
+
+/*
+div {
+    height: 300px;
+    width: 300px;
+    background: red;
+    margin-left: 400px;
+}*/
+
+/*é uma pseudo classe que vai ser aplicada quando estiver vazio,
+irá continuar da mesma cor ate a "DIV" ficar vazia*/
+/*
+.container:empty {
+    background: blue;
+}*/
+
+/*Temos algumas 'li' mas sós a primeira que será 
+aplicado o desejado
+li:first-child {
+    color: red;
+}*/
+
+/*Todo primeiro span que ele encontrar vai implementar o desejado*/
+/*
+span:first-of-type{
+    color: red;
+}
+p:first-of-type{
+color: blue;
+}*/
+
+/*Ele pega o ultimo li
+li:last-child{
+    color: red;
+}*/
+/*Serve para não estilizar o que estiver entre parenteses
+no 'NOT'*/
+/*.container :not(p){
+    color: red;
+}*/
+
+/*pode escolher um filho específico para
+ estilizar*/
+ li:nth-child(1){
+    color: red;
+ }
+
+ /*esse conta de tras para frente*/
+ li:nth-last-child(1){
+    color: blue;
+ }

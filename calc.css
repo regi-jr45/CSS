@@ -1,0 +1,13 @@
+/*CALC - É UMA FORMA DE CRIAR CÁLCULOS NO CSS*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: calc((50vw + 200px)/2);
+    height: calc(100vh - 200px);
+    background: red;
+}

@@ -1,0 +1,22 @@
+*{
+    box-sizing: border-box;
+}
+
+
+
+.box {
+    width: 100px;
+    height: 100px;
+    background: #ff1493;
+    padding: 20px;
+    border:10px solid #0000ff ;/*nessa propriedade colocamos 3 configurações,sendo: 1º o tamanho da borda,
+    2º tipo da borda e 3º a cor da borda ;*/
+
+
+}
+
+/*BOX SIZING - vem como configuração de content box, ou seja, vai sempre somando
+esses valores, com isso vai crescendo o nosso width e height
+- Mas também temos a configuração border box, que fará com que 
+tudo que for sendo acrescido vai sendo retirado do width e height
+, com isso não alterando seus valores iniciais*/

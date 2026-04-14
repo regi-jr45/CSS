@@ -1,0 +1,60 @@
+.box {
+    width: 50px;
+    height: 50px;
+    background: #ff1493;
+    /*padding: 60px;*/
+    margin: 20px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    padding-right: 10px;
+    padding-left: 5px;
+
+    margin: 50px 50px;
+}
+
+.box-2 {
+    width: 50px;
+    height: 50px;
+    background: #9932cc;
+    padding: 60px;
+    /* essa aplicação é interna, enquanto a margem é externa*/
+    margin: 50px;
+    /*É o espaçamento externo*/
+    margin-top: 20px;
+    /*margem superior*/
+    margin-bottom: 30px;
+    /*margem inferior*/
+    margin-right: 10px;
+    /*margem a direita*/
+    margin-left: 15px;
+    /*margem a esquerda*/
+
+    margin: 10px 50px 30px 5px;
+
+    /*padding-top: 20px;
+    padding-bottom: 30px;
+    padding-right: 10px;
+    padding-left: 5px;*/
+
+
+}
+
+/*ATALHOS:
+- O que for falar agora serve tanto para o PADDING
+ como para o MARGIN, quando usamos esses recursos são aplicados
+ espaços entre todas as direções, co o foi aplicado acima.
+ Essa mesma condição pode ser aplicada no PADDING 
+ 
+ - Outra forma é aplicar tudo na mesma linha, seguindo sempre
+ a sequência igual a de cima, então , podemos fazer da seguinte forma:
+ MARGIN: 10PX 50PX 30PX 5PX
+ 
+ -Quando vc quer a mesma distância para a esquerda e direita
+ então ao utilizar apenas 3 valores, o segundo elemento ficará 
+ servindo tanto para o lado esquerdo como para o lado direito.
+ ex. PADDING: 10px _50px_ 30px - o 50 px ficará sendo a referência
+ tanto para o lado esquerdo e direito
+
+ - Outro atalho é quando temos apenas 2 valores, então o CSS vai entender
+ que o 1º será para em cima e embaixo e o 2º será para
+ esquerda e direita */

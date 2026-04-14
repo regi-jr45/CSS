@@ -1,0 +1,46 @@
+/*VAMOS FALAR DE POSITION
+
+
+-position: static(padrão)- Não aceita valores de top, bottom, right e left.
+- position: fixed - fixa o elemento na tela.
+-position: relative - posição relativa a posição inicial dele.
+-position: absolute - posição absoluta(fixa) a algum elemento ou a página
+            - se não tiver pai/ pai for static-> posiciona referente a página.
+            - se o pai Não for static-> posiciona referente ao pai
+            
+propriedades:
+    -top
+    -bottom
+    -left
+    -right
+    Nas aulas ele está usando o próprio navegador, usando a barra
+    a ba inspecionar para mudar os tipos de positions para
+    facilitar a visualização das mudanças.
+    */
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        height: 200vh;
+        width: 200vw;
+
+    }
+
+    .div-dad{
+        height: 350px;
+        width:350px;
+        background-color: #ff1396;
+    }
+
+    .div-son{
+        height: 150px;
+        width: 150px;
+        background-color: #ff0;
+
+    }
+
+    div-son2{
+        height: 150px;
+        width: 150px;
+        background-color: #ff0000;
+    }
